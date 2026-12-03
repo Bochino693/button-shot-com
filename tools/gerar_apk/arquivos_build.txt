@@ -1,6 +1,7 @@
 .gitattributes
 .gitignore
 GERAR_APK_AGORA.bat
+GRAVAR_SERIAL.bat
 LEIA-ME.txt
 cenas/abertura.tscn
 cenas/chave.tscn
