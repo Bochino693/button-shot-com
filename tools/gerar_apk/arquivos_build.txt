@@ -419,3 +419,6 @@ tools/gerar_sons_trave.py
 tools/modelos3d/bola.py
 tools/modelos3d/cristo.py
 tools/modelos3d/jogador.py
+autoload/Licenca.gd
+licenca_local.gd
+tools/preparar_licenca.ps1

@@ -2,3 +2,5 @@
 build/
 *.tmp
 export.cfg
+# chave de criptografia do ativador (NUNCA vai pro GitHub)
+tools/.chave_cripto.txt
